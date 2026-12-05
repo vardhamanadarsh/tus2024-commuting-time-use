@@ -1,0 +1,8 @@
+Activity,Coefficient,SE,p_value,N
+Sleep,-19.310,0.460,<0.001,179585
+Personal care,-1.927,0.315,<0.001,179585
+Leisure,-27.792,0.498,<0.001,179585
+Social activities,-31.577,0.573,<0.001,179585
+Learning,-0.821,0.074,<0.001,179585
+Domestic work,-22.547,0.374,<0.001,179585
+Caregiving,-5.607,0.196,<0.001,179585
