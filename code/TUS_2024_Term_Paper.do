@@ -11,7 +11,7 @@
 *===================================================================*
 * 1. PROJECT SETUP: EDIT THESE PATHS
 *===================================================================*
-local project_dir "Indian Economy 2026 Submission/Term Paper Submission with Data Codes Nov 23/Group 6"
+local project_dir "Indian Economy 2026 Data"
 local data_dir "`project_dir'\data"
 local output_dir "`project_dir'\output"
 
